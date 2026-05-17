@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warung Bu Sari — Kontak & Pemesanan</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <style>
+    /* Custom CSS ≤20% */
+    :root { --cream:#faf7f2; --brown:#3d2b1f; --gold:#c8943a; --soft:#f0ebe2; }
+    body  { font-family:'Inter',sans-serif; background:var(--cream); color:var(--brown); }
+    .serif { font-family:'Lilita One',cursive; }
+    .gold  { color:var(--gold); }
+    .divider { width:48px; height:2px; background:var(--gold); }
+    .info-icon { width:40px; height:40px; border-radius:8px; flex-shrink:0; display:flex; align-items:center; justify-content:center; background:var(--soft); }
+    .map-img { width:100%; height:160px; object-fit:cover; border-radius:.5rem; }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand serif fs-4 fw-bold" style="color:var(--brown)" href="index.html">🍜 Warung Bu Sari</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto gap-2 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" style="color:var(--brown)" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" style="color:var(--brown)" href="profile.html">Tentang Kami</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" style="color:var(--gold);border-bottom:2px solid var(--gold)" href="contact.html">Kontak</a></li>
+        <li class="nav-item ms-lg-2">
+          <a href="#order" class="btn btn-sm px-4 py-2 fw-semibold text-white" style="background:var(--gold);border-radius:4px">Pesan Sekarang</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<section class="py-5 text-center" style="background:var(--soft)">
+  <div class="container py-2">
+    <p class="text-uppercase text-muted mb-1" style="font-size:.72rem;letter-spacing:.15em">Hubungi Kami</p>
+    <h1 class="serif display-5 fw-bold mb-2">Kontak & <span class="gold">Pemesanan</span></h1>
+    <p class="text-secondary mx-auto" style="max-width:480px;font-size:.93rem;line-height:1.8">
+      Pesan langsung melalui form di bawah atau hubungi kami via WhatsApp. Kami siap melayani dengan sepenuh hati!
+    </p>
+  </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<section class="container py-5">
+  <div class="row g-5">
+
+    <!-- INFO KONTAK -->
+    <div class="col-lg-4">
+      <p class="text-uppercase text-muted mb-1" style="font-size:.72rem;letter-spacing:.15em">Info</p>
+      <h2 class="serif fw-bold mb-2">Informasi <span class="gold">Kami</span></h2>
+      <div class="divider mb-4"></div>
+
+      <div class="d-flex flex-column gap-4">
+        <div class="d-flex gap-3 align-items-start">
+          <div class="info-icon"><i class="bi bi-geo-alt-fill" style="color:var(--gold)"></i></div>
+          <div>
+            <div class="fw-semibold mb-1" style="font-size:.88rem">Alamat</div>
+            <div class="text-muted" style="font-size:.84rem;line-height:1.7">Jl. Pahlawan No. 12, Kel. Tegalsari,<br>Surabaya, Jawa Timur 60252</div>
+          </div>
+        </div>
+        <div class="d-flex gap-3 align-items-start">
+          <div class="info-icon"><i class="bi bi-clock-fill" style="color:var(--gold)"></i></div>
+          <div>
+            <div class="fw-semibold mb-1" style="font-size:.88rem">Jam Operasional</div>
+            <div class="text-muted" style="font-size:.84rem;line-height:1.8">
+              Senin – Jumat: 07.00 – 21.00<br>
+              Sabtu – Minggu: 07.00 – 22.00
+            </div>
+          </div>
+        </div>
+        <div class="d-flex gap-3 align-items-start">
+          <div class="info-icon"><i class="bi bi-whatsapp" style="color:var(--gold)"></i></div>
+          <div>
+            <div class="fw-semibold mb-1" style="font-size:.88rem">WhatsApp</div>
+            <a href="https://wa.me/6281234567890" class="text-decoration-none" style="color:var(--gold);font-size:.88rem">+62 812-3456-7890</a>
+          </div>
+        </div>
+        <div class="d-flex gap-3 align-items-start">
+          <div class="info-icon"><i class="bi bi-instagram" style="color:var(--gold)"></i></div>
+          <div>
+            <div class="fw-semibold mb-1" style="font-size:.88rem">Instagram</div>
+            <span style="color:var(--gold);font-size:.88rem">@warungbusari</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Foto suasana warung -->
+      <img
+        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&auto=format&fit=crop&q=80"
+        alt="Suasana Warung Bu Sari"
+        class="map-img mt-4 shadow-sm"
+      />
+      <p class="text-muted text-center mt-1" style="font-size:.72rem">Suasana Warung Bu Sari</p>
+    </div>
+
+    <!-- FORM PEMESANAN -->
+    <div class="col-lg-8" id="order">
+      <p class="text-uppercase text-muted mb-1" style="font-size:.72rem;letter-spacing:.15em">Form</p>
+      <h2 class="serif fw-bold mb-2">Pesan <span class="gold">Sekarang</span></h2>
+      <div class="divider mb-4"></div>
+
+      <!-- Alert sukses -->
+      <div id="alert-success" class="alert d-none align-items-start gap-3 mb-4"
+           style="background:#e8f5e9;border:none;border-radius:10px;border-left:4px solid #4caf50">
+        <i class="bi bi-check-circle-fill mt-1" style="color:#4caf50;font-size:1.2rem;flex-shrink:0"></i>
+        <div>
+          <div class="fw-semibold mb-1">Pesanan berhasil dikirim! 🎉</div>
+          <div id="order-summary" style="font-size:.88rem;color:#555;line-height:1.8"></div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-4 shadow-sm p-4 p-md-5" id="form-wrapper">
+        <!-- Nama -->
+        <div class="mb-3">
+          <label class="form-label fw-semibold" style="font-size:.85rem">Nama Lengkap <span style="color:#e53935">*</span></label>
+          <input type="text" id="nama" class="form-control" placeholder="Masukkan nama Anda"
+                 style="border-radius:6px;border-color:#ddd;font-size:.88rem" />
+          <div class="invalid-feedback">Nama tidak boleh kosong.</div>
+        </div>
+        <!-- No HP -->
+        <div class="mb-3">
+          <label class="form-label fw-semibold" style="font-size:.85rem">Nomor WhatsApp <span style="color:#e53935">*</span></label>
+          <div class="input-group">
+            <span class="input-group-text" style="background:var(--soft);border-color:#ddd;font-size:.85rem">+62</span>
+            <input type="tel" id="hp" class="form-control" placeholder="8xx-xxxx-xxxx"
+                   style="border-radius:0 6px 6px 0;border-color:#ddd;font-size:.88rem" />
+          </div>
+          <div class="text-danger mt-1" id="err-hp" style="font-size:.78rem;display:none">Nomor HP tidak valid (min. 9 digit).</div>
+        </div>
+        <!-- Pilih Menu -->
+        <div class="mb-3">
+          <label class="form-label fw-semibold" style="font-size:.85rem">Pilih Menu <span style="color:#e53935">*</span></label>
+          <select id="menu" class="form-select" style="border-radius:6px;border-color:#ddd;font-size:.88rem">
+            <option value="">-- Pilih menu --</option>
+            <option value="Nasi Rawon – Rp 18.000">🥣 Nasi Rawon – Rp 18.000</option>
+            <option value="Nasi Gudeg – Rp 16.000">🍱 Nasi Gudeg – Rp 16.000</option>
+            <option value="Nasi Pecel – Rp 13.000">🥗 Nasi Pecel – Rp 13.000</option>
+            <option value="Ayam Bakar Kecap – Rp 22.000">🍗 Ayam Bakar Kecap – Rp 22.000</option>
+            <option value="Sayur Lodeh – Rp 12.000">🥘 Sayur Lodeh – Rp 12.000</option>
+            <option value="Es Teh Manis – Rp 5.000">🧊 Es Teh Manis – Rp 5.000</option>
+          </select>
+          <div class="text-danger mt-1" id="err-menu" style="font-size:.78rem;display:none">Pilih menu terlebih dahulu.</div>
+        </div>
+        <!-- Jumlah Porsi -->
+        <div class="mb-3">
+          <label class="form-label fw-semibold" style="font-size:.85rem">Jumlah Porsi <span style="color:#e53935">*</span></label>
+          <div class="d-flex align-items-center gap-3">
+            <button id="btn-minus" class="btn btn-outline-secondary px-3" style="border-radius:6px;border-color:#ccc">−</button>
+            <span id="qty-display" class="fw-bold fs-5" style="min-width:32px;text-align:center">1</span>
+            <button id="btn-plus"  class="btn btn-outline-secondary px-3" style="border-radius:6px;border-color:#ccc">+</button>
+            <span class="text-muted" style="font-size:.82rem">porsi</span>
+          </div>
+        </div>
+        <!-- Tipe Pesanan -->
+        <div class="mb-3">
+          <label class="form-label fw-semibold" style="font-size:.85rem">Tipe Pesanan <span style="color:#e53935">*</span></label>
+          <div class="d-flex gap-3 flex-wrap">
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="tipe" id="dineIn" value="Makan di tempat" checked />
+              <label class="form-check-label" for="dineIn" style="font-size:.88rem">Makan di Tempat</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="tipe" id="takeAway" value="Bawa pulang" />
+              <label class="form-check-label" for="takeAway" style="font-size:.88rem">Bawa Pulang</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="tipe" id="delivery" value="Delivery" />
+              <label class="form-check-label" for="delivery" style="font-size:.88rem">Delivery</label>
+            </div>
+          </div>
+        </div>
+        <!-- Catatan -->
+        <div class="mb-4">
+          <label class="form-label fw-semibold" style="font-size:.85rem">Catatan Tambahan</label>
+          <textarea id="catatan" class="form-control" rows="3" placeholder="Contoh: tidak pedas, tanpa bawang, dll."
+                    style="border-radius:6px;border-color:#ddd;font-size:.88rem;resize:none"></textarea>
+          <div class="text-end text-muted mt-1" id="char-count" style="font-size:.72rem">0 / 150</div>
+        </div>
+        <!-- Submit -->
+        <button id="submit-btn" class="btn w-100 py-2 fw-semibold text-white" style="background:var(--gold);border-radius:6px;font-size:.92rem">
+          <i class="bi bi-send-fill me-2"></i>Kirim Pesanan
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-4 text-center" style="background:var(--brown);color:#e8d5b7">
+  <div class="container">
+    <div class="serif fs-5 fw-bold mb-1">🍜 Warung Bu Sari</div>
+    <p class="mb-1" style="font-size:.82rem;opacity:.7">Jl. Pahlawan No. 12, Surabaya &nbsp;|&nbsp; Buka 07.00 – 21.00</p>
+    <div class="d-flex justify-content-center gap-3 mt-2">
+      <a href="index.html" style="color:#e8d5b7;font-size:.8rem;opacity:.75;text-decoration:none">Home</a>
+      <a href="profile.html" style="color:#e8d5b7;font-size:.8rem;opacity:.75;text-decoration:none">Tentang Kami</a>
+      <a href="contact.html" style="color:#e8d5b7;font-size:.8rem;opacity:.75;text-decoration:none">Kontak</a>
+    </div>
+    <p class="mt-2 mb-0" style="font-size:.75rem;opacity:.45">© 2025 Warung Bu Sari. Semua hak dilindungi.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Quantity counter
+let qty = 1;
+document.getElementById('btn-minus').addEventListener('click', () => {
+  if (qty > 1) { qty--; document.getElementById('qty-display').textContent = qty; }
+});
+document.getElementById('btn-plus').addEventListener('click', () => {
+  if (qty < 20) { qty++; document.getElementById('qty-display').textContent = qty; }
+});
+
+// Char counter
+document.getElementById('catatan').addEventListener('input', function () {
+  if (this.value.length > 150) this.value = this.value.slice(0, 150);
+  document.getElementById('char-count').textContent = `${this.value.length} / 150`;
+});
+
+// Form validation & submit
+document.getElementById('submit-btn').addEventListener('click', () => {
+  let valid = true;
+
+  const nama = document.getElementById('nama');
+  if (!nama.value.trim()) { nama.classList.add('is-invalid'); valid = false; }
+  else nama.classList.remove('is-invalid');
+
+  const hp    = document.getElementById('hp');
+  const hpErr = document.getElementById('err-hp');
+  const hpNum = hp.value.replace(/\D/g, '');
+  if (hpNum.length < 9) {
+    hp.classList.add('is-invalid'); hpErr.style.display = 'block'; valid = false;
+  } else { hp.classList.remove('is-invalid'); hpErr.style.display = 'none'; }
+
+  const menu    = document.getElementById('menu');
+  const menuErr = document.getElementById('err-menu');
+  if (!menu.value) {
+    menu.classList.add('is-invalid'); menuErr.style.display = 'block'; valid = false;
+  } else { menu.classList.remove('is-invalid'); menuErr.style.display = 'none'; }
+
+  if (!valid) return;
+
+  const tipe    = document.querySelector('input[name="tipe"]:checked').value;
+  const catatan = document.getElementById('catatan').value.trim();
+
+  document.getElementById('order-summary').innerHTML = `
+    <b>Nama:</b> ${nama.value.trim()}<br>
+    <b>Menu:</b> ${menu.value}<br>
+    <b>Jumlah:</b> ${qty} porsi<br>
+    <b>Tipe:</b> ${tipe}<br>
+    ${catatan ? `<b>Catatan:</b> ${catatan}<br>` : ''}
+    <b>No. WA:</b> +62${hpNum}
+  `;
+  document.getElementById('alert-success').classList.remove('d-none');
+  document.getElementById('alert-success').classList.add('d-flex');
+  document.getElementById('form-wrapper').classList.add('d-none');
+  document.getElementById('order').scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
+
+// Clear invalid on input
+['nama','hp','menu'].forEach(id => {
+  document.getElementById(id).addEventListener('input', function () {
+    this.classList.remove('is-invalid');
+    const err = document.getElementById('err-' + id);
+    if (err) err.style.display = 'none';
+  });
+});
+</script>
+</body>
+</html>
